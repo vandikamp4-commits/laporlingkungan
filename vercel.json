@@ -1,7 +1,7 @@
 {
   "framework": "vite",
-  "buildCommand": "vite build",
-  "outputDirectory": "dist",
+  "buildCommand": "vite build --config apps/warga/vite.config.js",
+  "outputDirectory": "dist/warga",
   "rewrites": [
     { "source": "/((?!api/|uploads/|assets/|design/).*)", "destination": "/index.html" }
   ]
