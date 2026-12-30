@@ -37,7 +37,7 @@ export default function PortalLayout() {
         <div className="gov-shell gov-header-inner">
           <Link to="/" className="gov-brand" aria-label="Beranda LaporLingkungan">
             <span className="gov-brand-mark" aria-hidden="true">
-              <img src="/lapor-brand-lime.png" alt="" width="36" height="36" />
+              <img src="/lapor-brand-dark.png" alt="" width="36" height="36" />
             </span>
             <span className="gov-brand-text">
               <strong>LaporLingkungan</strong>
@@ -96,7 +96,7 @@ export default function PortalLayout() {
           <div>
             <Link to="/" className="gov-footer-brand">
               <span className="gov-brand-mark" aria-hidden="true">
-                <img src="/lapor-brand-lime.png" alt="" width="32" height="32" />
+                <img src="/lapor-brand-dark.png" alt="" width="32" height="32" />
               </span>
               <span>
                 <strong>LaporLingkungan</strong>

@@ -79,7 +79,7 @@ export default function Login() {
           <div className="login-brand-inner">
             <span className="login-logo">
               <img
-                src={`${import.meta.env.BASE_URL}lapor-brand-lime.png`}
+                src={`${import.meta.env.BASE_URL}lapor-brand-dark.png`}
                 alt="Logo LaporLingkungan"
                 width="46"
                 height="46"

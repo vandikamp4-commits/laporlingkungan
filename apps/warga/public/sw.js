@@ -1,9 +1,9 @@
-const CACHE = 'laporlingkungan-warga-v3';
+const CACHE = 'laporlingkungan-warga-v4';
 const SHELL = [
   '/',
   '/index.html',
   '/manifest.json',
-  '/lapor-brand-lime.png',
+  '/lapor-brand-dark.png',
   '/favicon-64.png',
   '/apple-touch-icon.png',
 ];

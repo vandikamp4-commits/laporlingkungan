@@ -134,88 +134,49 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="gov-section" id="form-laporan">
-        <div className="gov-shell design-form-wrap">
+      <section className="design-service-strip" aria-label="Ringkasan layanan">
+        <div className="gov-shell design-service-grid">
+          <div><strong>2 min</strong><span>Waktu isi form</span></div>
+          <div><strong>{summary ? stats.selesai : '—'}</strong><span>Laporan diselesaikan</span></div>
+          <div><strong>Rp0</strong><span>Gratis untuk melapor</span></div>
+          <div><strong>24 jam</strong><span>Akses portal warga</span></div>
+        </div>
+        {summary?.demo && <p className="design-demo-note">Angka laporan menggunakan data contoh.</p>}
+      </section>
+
+            <section className="design-workspace" id="form-laporan">
+        <div className="gov-shell design-workspace-grid">
+          <aside className="design-workflow" id="alur">
+            <h2>Standar Alur Penanganan Laporan</h2>
+            <ol>
+              {STEPS.map((step) => {
+                const Icon = step.icon;
+                return (
+                  <li key={step.n}>
+                    <span className="design-step-icon"><Icon size={20} /></span>
+                    <div>
+                      <h3>{step.title}</h3>
+                      <p>{step.body}</p>
+                      <span className="design-step-time"><Clock size={12} /> {step.time}</span>
+                    </div>
+                    <span className="design-step-number">{step.n}</span>
+                  </li>
+                );
+              })}
+            </ol>
+          </aside>
           <QuickReportForm />
         </div>
       </section>
 
-      <section className="gov-metrics-band" aria-label="Statistik kinerja layanan">
-        <div className="gov-shell">
-          {summary?.demo && <p className="design-demo-note">Angka berikut menggunakan data contoh.</p>}
-          <div className="gov-metrics">
-            <div className="gov-metric">
-              <span className="gov-metric-icon" aria-hidden="true">
-                <Inbox size={18} />
-              </span>
-              <span className="gov-metric-label">Total Laporan Masuk</span>
-              <span className="gov-metric-value">{stats.total}</span>
-              <small>Seluruh laporan yang diterima</small>
-            </div>
-            <div className="gov-metric">
-              <span className="gov-metric-icon" aria-hidden="true">
-                <Clock size={18} />
-              </span>
-              <span className="gov-metric-label">Sedang Ditindaklanjuti</span>
-              <span className="gov-metric-value">{stats.proses}</span>
-              <small>Dalam verifikasi &amp; penanganan</small>
-            </div>
-            <div className="gov-metric">
-              <span className="gov-metric-icon" aria-hidden="true">
-                <CheckCircle size={18} />
-              </span>
-              <span className="gov-metric-label">Laporan Tuntas</span>
-              <span className="gov-metric-value">{stats.selesai}</span>
-              <small>Ditutup dengan bukti penanganan</small>
-            </div>
-            <div className="gov-metric">
-              <span className="gov-metric-icon" aria-hidden="true">
-                <Wrench size={18} />
-              </span>
-              <span className="gov-metric-label">Rata-rata Waktu Respons</span>
-              <span className="gov-metric-value">
-                {formatMinutes(summary?.median?.perbaikanMenit ?? null)}
-              </span>
-              <small>Median waktu penanganan</small>
-            </div>
-          </div>
+<section className="design-testimonial">
+        <div className="gov-shell design-testimonial-inner">
+          <img src="/design/testimonial-sarah.png" alt="" />
+          <div><blockquote>“Jalan di depan rumah saya diperbaiki dengan cepat.”</blockquote><p>Sarah · Contoh testimoni</p></div>
         </div>
       </section>
 
-      <section className="gov-section" id="alur">
-        <div className="gov-shell">
-          <div className="gov-section-head">
-            <span className="gov-eyebrow">Alur Layanan</span>
-            <h2 className="gov-h2">Standar Alur Penanganan Laporan</h2>
-            <p className="gov-sub">
-              Setiap laporan melewati empat tahap yang sama, dengan estimasi waktu yang jelas dan
-              dapat Anda pantau kapan saja.
-            </p>
-          </div>
-
-          <ol className="gov-steps">
-            {STEPS.map((step) => {
-              const Icon = step.icon;
-              return (
-                <li key={step.n} className="gov-step">
-                  <span className="gov-step-node" aria-hidden="true">
-                    <Icon size={22} />
-                    <span className="gov-step-number">{step.n}</span>
-                  </span>
-                  <h3>{step.title}</h3>
-                  <p>{step.body}</p>
-                  <span className="gov-step-time">
-                    <Clock size={12} />
-                    {step.time}
-                  </span>
-                </li>
-              );
-            })}
-          </ol>
-        </div>
-      </section>
-
-      <section className="gov-section gov-section-alt" id="transparansi">
+            <section className="gov-section gov-section-alt" id="transparansi">
         <div className="gov-shell">
           <div className="gov-section-head">
             <span className="gov-eyebrow">Transparansi Publik</span>

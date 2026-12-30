@@ -157,3 +157,49 @@
   max-width: none;
   object-fit: contain;
 }
+
+/* Home layout from the supplied PBO mock. */
+.gov-app .gov-brand-mark { background: #345c55; border-radius: 6px; }
+.gov-app .gov-brand-text small { display: none; }
+.gov-app .gov-header-inner { min-height: 68px; padding: 8px 0; }
+.gov-app .gov-nav-link.is-active { background: #345c55; color: white; border-radius: 999px; }
+.gov-app .gov-hero { padding: 0; background: #e7f7ef; }
+.gov-app .gov-hero-grid { min-height: clamp(380px, 46.5vw, 620px); }
+.gov-app .gov-hero-copy { padding: 24px 0; }
+.gov-app .gov-h1 { color: #345c55; font-size: clamp(40px, 4.1vw, 56px); }
+.gov-app .gov-hero .gov-tracker { margin-bottom: 0; }
+.design-service-strip { background: #345c55; padding: 24px 0; color: white; }
+.design-service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; text-align: center; }
+.design-service-grid div { display: flex; flex-direction: column; gap: 4px; }
+.design-service-grid strong { color: #c6f963; font-size: clamp(23px, 2.5vw, 34px); line-height: 1.2; }
+.design-service-grid span, .design-service-strip .design-demo-note { font-size: 13px; }
+.design-service-strip .design-demo-note { text-align: center; margin: 10px 0 0; }
+.design-workspace { padding: 64px 0; background: #f8f8f8; }
+.design-workspace-grid { display: grid; grid-template-columns: minmax(0, 0.48fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+.design-workflow, .design-workspace .gov-form-card { border: 1px solid #dde4e1; border-radius: 24px; padding: clamp(20px, 2.5vw, 34px); }
+.design-workflow { background: #e7f7ef; color: #345c55; }
+.design-workflow h2 { font-size: 24px; line-height: 1.3; margin: 0 0 20px; }
+.design-workflow ol { list-style: none; padding: 0; margin: 0; }
+.design-workflow li { display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; padding: 18px 0; border-bottom: 1px solid #c3ebe1; align-items: start; }
+.design-workflow li:last-child { border: 0; padding-bottom: 0; }
+.design-step-icon { background: #c6f963; border-radius: 12px; display: grid; place-items: center; width: 44px; height: 44px; }
+.design-workflow h3 { font-size: 16px; margin: 0 0 6px; color: #345c55; }
+.design-workflow p { font-size: 13px; color: #5d5f5f; margin: 0 0 10px; }
+.design-step-time, .design-step-number { background: white; border: 1px solid #dde4e1; border-radius: 999px; padding: 4px 8px; font-size: 11px; }
+.design-step-time { display: inline-flex; align-items: center; gap: 4px; }
+.design-testimonial { background: #e7f7ef; padding: 64px 0; }
+.design-testimonial-inner { display: flex; align-items: center; justify-content: center; gap: clamp(24px, 7vw, 100px); }
+.design-testimonial img { width: min(260px, 32%); height: auto; }
+.design-testimonial blockquote { margin: 0; max-width: 650px; color: #345c55; font-size: clamp(24px, 3vw, 36px); font-weight: 800; text-transform: uppercase; line-height: 1.2; }
+.design-testimonial p { color: #5d5f5f; font-weight: 700; }
+.gov-app .gov-footer { background: #345c55; color: white; }
+.gov-app .gov-footer h3, .gov-app .gov-footer strong { color: #c6f963; }
+@media (max-width: 800px) {
+  .design-workspace-grid { grid-template-columns: 1fr; }
+  .design-service-grid { grid-template-columns: repeat(2, 1fr); }
+  .gov-app .gov-hero-grid { min-height: 0; }
+}
+@media (max-width: 500px) {
+  .design-testimonial-inner { flex-direction: column; text-align: center; }
+  .design-testimonial img { width: 160px; }
+}
