@@ -1,0 +1,8 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build:warga",
+  "outputDirectory": "dist/warga",
+  "rewrites": [
+    { "source": "/((?!api/|uploads/|assets/|design/).*)", "destination": "/index.html" }
+  ]
+}

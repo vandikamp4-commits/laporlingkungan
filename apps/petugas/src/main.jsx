@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom';
 import App from './App.jsx';
 import { AuthProvider } from '@shared/lib/auth.jsx';
 import '@shared/styles.css';
+import '@shared/design-mock.css';
 
 // Portal Petugas punya server/origin sendiri, jadi selalu di root.
 const basename = import.meta.env.BASE_URL.replace(/\/$/, '');

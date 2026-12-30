@@ -9,6 +9,8 @@
     "dev:warga": "vite --config apps/warga/vite.config.js",
     "dev:petugas": "vite --config apps/petugas/vite.config.js",
     "dev:client": "npm run dev:warga",
+    "build:warga": "vite build --config apps/warga/vite.config.js",
+    "build:petugas": "vite build --config apps/petugas/vite.config.js",
     "build": "vite build --config apps/warga/vite.config.js && vite build --config apps/petugas/vite.config.js",
     "start": "node server/start-all.js",
     "start:api": "node server/start-all.js api",
