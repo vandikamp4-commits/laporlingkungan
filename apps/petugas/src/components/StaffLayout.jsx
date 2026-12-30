@@ -28,7 +28,7 @@ export default function StaffLayout() {
             rel="noreferrer"
           >
             <span className="brand-mark brand-mark-logo">
-              <img src={`${import.meta.env.BASE_URL}logo-mark.png`} alt="" width="40" height="40" />
+              <img src={`${import.meta.env.BASE_URL}lapor-brand-lime.png`} alt="" width="40" height="40" />
             </span>
             <span className="brand-text">
               <strong>LaporLingkungan</strong>

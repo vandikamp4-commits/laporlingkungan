@@ -145,3 +145,15 @@
 .gov-app .gov-brand-mark { background: #345c55; overflow: hidden; }
 .gov-app .gov-brand-mark img, .staff-shell .brand-mark-logo img { object-fit: contain; }
 .design-demo-note { color: #ecfdf5; font-size: 13px; }
+.gov-app .gov-brand-mark {
+  background: #f8f8f8;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.gov-app .gov-brand-mark img {
+  width: 40px;
+  height: 40px;
+  max-width: none;
+  object-fit: contain;
+}
