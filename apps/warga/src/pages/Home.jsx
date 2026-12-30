@@ -108,12 +108,13 @@ export default function Home() {
               Layanan Terpadu &amp; Terlindungi
             </span>
 
-            <h1 className="gov-h1">Jangan Takut Lapor, Semua Layanan Gratis!</h1>
+            <h1 className="gov-h1">Ada Masalah?<br />Lapor Saja.</h1>
 
             <p className="gov-lead">
-              Suara Anda sangat berarti. Mari kita saling menjaga dan mendukung demi menciptakan
-              lingkungan yang aman agar kita bisa bertumbuh dan berkembang bersama.
+              Gratis dan hanya perlu 2 menit. Laporkan masalah lingkungan dan pantau tindak lanjutnya.
             </p>
+
+            <a className="gov-btn gov-btn-primary" href="#form-laporan">Buat laporan <ArrowRight size={16} /></a>
 
             <form className="gov-tracker" onSubmit={submitTrack}>
               <label htmlFor="quick-track">Lacak Kode Tiket</label>
@@ -137,9 +138,15 @@ export default function Home() {
             </form>
           </div>
 
-          <div id="form-laporan">
-            <QuickReportForm />
+          <div className="design-hero-art">
+            <img src="/design/hero-illustration.png" alt="Petugas memperbaiki jalan" />
           </div>
+        </div>
+      </section>
+
+      <section className="gov-section" id="form-laporan">
+        <div className="gov-shell design-form-wrap">
+          <QuickReportForm />
         </div>
       </section>
 

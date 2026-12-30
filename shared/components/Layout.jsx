@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Menu, ShieldCheck, X } from './icons.jsx';
-import { STAFF_LOGIN_URL } from '@shared/lib/urls.js';
 
 const NAV = [
   { to: '/', label: 'Beranda', end: true },
@@ -71,14 +70,9 @@ export default function PortalLayout() {
             <Link to="/lacak" className="gov-btn gov-btn-outline">
               Cek Status Laporan
             </Link>
-            <a
-              href={STAFF_LOGIN_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="gov-btn gov-btn-primary"
-            >
-              Masuk / Daftar
-            </a>
+            <Link to="/lapor" className="gov-btn gov-btn-primary">
+              Buat Laporan
+            </Link>
             <button
               type="button"
               className="gov-nav-toggle"
@@ -125,9 +119,6 @@ export default function PortalLayout() {
               <Link to="/panduan">Panduan Melapor</Link>
               <Link to="/privasi">Kebijakan Privasi &amp; Perlindungan Pelapor</Link>
               <Link to="/faq">Pertanyaan Umum (FAQ)</Link>
-              <a href={STAFF_LOGIN_URL} target="_blank" rel="noreferrer">
-                Portal Petugas
-              </a>
             </nav>
           </div>
 

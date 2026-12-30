@@ -6,6 +6,7 @@ import { AuthProvider } from '@shared/lib/auth.jsx';
 import '@shared/styles.css';
 import '@shared/portal-v2.css';
 import '@shared/gov-ui.css';
+import '@shared/design-mock.css';
 
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
