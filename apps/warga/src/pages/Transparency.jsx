@@ -57,6 +57,7 @@ export default function Transparency() {
           {error}
         </Alert>
       )}
+      {data?.demo && <Alert tone="info" title="Data contoh">Statistik ini menggunakan data demo, belum terhubung ke database laporan.</Alert>}
 
       {loading && !data && <LoadingCard text="Menghitung ringkasan layanan…" />}
 

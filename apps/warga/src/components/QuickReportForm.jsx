@@ -40,7 +40,7 @@ export default function QuickReportForm() {
   const navigate = useNavigate();
   const fileInputRef = useRef(null);
   const [kind, setKind] = useState('keluhan');
-  const [title, setTitle] = useState('');
+  const [title, setTitle] = useState(() => new URLSearchParams(window.location.search).get('judul') || '');
   const [description, setDescription] = useState('');
   const [category, setCategory] = useState('Penerangan');
   const [urgency, setUrgency] = useState('Sedang');

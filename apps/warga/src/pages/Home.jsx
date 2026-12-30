@@ -65,12 +65,12 @@ export default function Home() {
 
   async function load() {
     try {
-      const [transparency, reports] = await Promise.all([
+      const [transparency, reports] = await Promise.allSettled([
         api.transparency(),
         api.reports({ limit: 3 }),
       ]);
-      setSummary(transparency);
-      setRecent(reports.reports || []);
+      if (transparency.status === 'fulfilled') setSummary(transparency.value);
+      if (reports.status === 'fulfilled') setRecent(reports.value.reports || []);
     } catch (error) {
       console.error(error);
     } finally {
@@ -95,7 +95,7 @@ export default function Home() {
   function submitTrack(event) {
     event.preventDefault();
     if (!trackCode.trim()) return;
-    navigate(`/lacak?ticket=${encodeURIComponent(trackCode.trim())}`);
+    navigate(`/lapor?judul=${encodeURIComponent(trackCode.trim())}`);
   }
 
   return (
@@ -103,38 +103,28 @@ export default function Home() {
       <section className="gov-hero">
         <div className="gov-shell gov-hero-grid">
           <div className="gov-hero-copy">
-            <span className="gov-badge-official">
-              <ShieldCheck size={16} />
-              Layanan Terpadu &amp; Terlindungi
-            </span>
-
             <h1 className="gov-h1">Ada Masalah?<br />Lapor Saja.</h1>
 
             <p className="gov-lead">
               Gratis dan hanya perlu 2 menit. Laporkan masalah lingkungan dan pantau tindak lanjutnya.
             </p>
 
-            <a className="gov-btn gov-btn-primary" href="#form-laporan">Buat laporan <ArrowRight size={16} /></a>
-
             <form className="gov-tracker" onSubmit={submitTrack}>
-              <label htmlFor="quick-track">Lacak Kode Tiket</label>
+              <label htmlFor="quick-track" className="sr-only">Masalah yang ingin dilaporkan</label>
               <div className="gov-tracker-row">
                 <input
                   id="quick-track"
                   type="text"
                   value={trackCode}
                   onChange={(event) => setTrackCode(event.target.value)}
-                  placeholder="Contoh: LPR-2026-007"
+                  placeholder="Tulis masalah lingkungan..."
                   autoComplete="off"
                 />
                 <button type="submit" className="gov-btn gov-btn-primary" disabled={!trackCode.trim()}>
-                  Lacak
+                  Lapor
                   <ArrowRight size={15} />
                 </button>
               </div>
-              <p className="gov-tracker-hint">
-                Masukkan kode tiket yang Anda terima setelah laporan dikirim.
-              </p>
             </form>
           </div>
 
@@ -152,6 +142,7 @@ export default function Home() {
 
       <section className="gov-metrics-band" aria-label="Statistik kinerja layanan">
         <div className="gov-shell">
+          {summary?.demo && <p className="design-demo-note">Angka berikut menggunakan data contoh.</p>}
           <div className="gov-metrics">
             <div className="gov-metric">
               <span className="gov-metric-icon" aria-hidden="true">

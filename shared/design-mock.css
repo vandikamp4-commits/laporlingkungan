@@ -128,3 +128,20 @@
 .staff-shell .dash-hero .stat-card { background: #fff; color: #345c55; }
 .staff-shell .admin-thumb { border-radius: 12px; overflow: hidden; }
 .login-page .login-logo { background: #ecf9f3; }
+.gov-app .gov-topbar { display: none; }
+.gov-app .gov-hero { background: #ecf9f3; padding: 44px 0 0; }
+.gov-app .gov-hero-copy { padding-bottom: 48px; }
+.gov-app .gov-hero .gov-tracker {
+  margin-top: 24px;
+  padding: 4px;
+  background: white;
+  border: 1px solid #345c55;
+  border-radius: 999px;
+  max-width: 360px;
+}
+.gov-app .gov-hero .gov-tracker-row { display: flex; align-items: center; gap: 4px; }
+.gov-app .gov-hero .gov-tracker input { min-width: 0; flex: 1; border: 0; background: transparent; }
+.gov-app .gov-hero .gov-tracker .gov-btn { border-radius: 999px; }
+.gov-app .gov-brand-mark { background: #345c55; overflow: hidden; }
+.gov-app .gov-brand-mark img, .staff-shell .brand-mark-logo img { object-fit: contain; }
+.design-demo-note { color: #ecfdf5; font-size: 13px; }
