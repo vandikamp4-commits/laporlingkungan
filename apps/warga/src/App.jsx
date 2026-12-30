@@ -8,6 +8,7 @@ import ComplaintMap from './pages/ComplaintMap.jsx';
 import PublicInfo from './pages/PublicInfo.jsx';
 import MyReports from './pages/MyReports.jsx';
 import Transparency from './pages/Transparency.jsx';
+import DisplayPreferences from './pages/DisplayPreferences.jsx';
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
         <Route path="/tentang" element={<PublicInfo topic="tentang" />} />
         <Route path="/laporan-saya" element={<MyReports />} />
         <Route path="/transparansi" element={<Transparency />} />
+        <Route path="/pengaturan-tampilan" element={<DisplayPreferences />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>

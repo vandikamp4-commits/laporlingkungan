@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Menu, ShieldCheck, X } from './icons.jsx';
+import { readDisplayPreferences } from '../lib/displayPreferences.js';
 
 const NAV = [
   { to: '/', label: 'Beranda', end: true },
@@ -10,14 +11,25 @@ const NAV = [
 
 export default function PortalLayout() {
   const [open, setOpen] = useState(false);
+  const [preferences, setPreferences] = useState(readDisplayPreferences);
   const location = useLocation();
+
+  useEffect(() => {
+    const refresh = () => setPreferences(readDisplayPreferences());
+    window.addEventListener('lapor-display-preferences', refresh);
+    window.addEventListener('storage', refresh);
+    return () => {
+      window.removeEventListener('lapor-display-preferences', refresh);
+      window.removeEventListener('storage', refresh);
+    };
+  }, []);
 
   useEffect(() => {
     setOpen(false);
   }, [location.pathname]);
 
   return (
-    <div className="gov-app">
+    <div className="gov-app" data-text-size={preferences.size} data-reduced-motion={preferences.reduceMotion}>
       <a className="gov-skip" href="#konten-utama">
         Lewati ke konten utama
       </a>
@@ -63,6 +75,9 @@ export default function PortalLayout() {
             ))}
             <Link to="/#alur" className="gov-nav-link" onClick={() => setOpen(false)}>
               Alur Layanan
+            </Link>
+            <Link to="/pengaturan-tampilan" className="gov-nav-link" onClick={() => setOpen(false)}>
+              Pengaturan Tampilan
             </Link>
           </nav>
 

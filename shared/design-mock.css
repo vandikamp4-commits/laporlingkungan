@@ -228,3 +228,17 @@
 .staff-shell .tech-list-row { border-radius: 14px; background: #e7f7ef; }
 .login-page .login-brand { background: #345c55; }
 .login-page .login-card { border-radius: 20px; }
+.gov-app[data-text-size="besar"] { font-size: 18px; }
+.gov-app[data-text-size="sangat-besar"] { font-size: 20px; }
+.gov-app[data-text-size="besar"] :is(p, label, input, textarea, select) { font-size: 1.125rem; }
+.gov-app[data-text-size="sangat-besar"] :is(p, label, input, textarea, select) { font-size: 1.25rem; }
+.gov-app[data-reduced-motion="true"] *,
+.gov-app[data-reduced-motion="true"] *::before,
+.gov-app[data-reduced-motion="true"] *::after {
+  animation-duration: 0.01ms !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+.display-preferences { display: grid; gap: 16px; max-width: 720px; }
+.display-preferences fieldset { display: flex; flex-wrap: wrap; gap: 16px; border: 1px solid #dde4e1; border-radius: 12px; padding: 16px; }
+.display-preferences label { display: inline-flex; align-items: center; gap: 6px; }
