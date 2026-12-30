@@ -22,7 +22,7 @@ export default defineConfig({
     },
   },
   build: {
-    outDir: path.resolve(rootDir, 'dist/warga'),
+    outDir: process.env.VERCEL ? path.resolve(appDir, 'dist') : path.resolve(rootDir, 'dist/warga'),
     emptyOutDir: true,
   },
 });
