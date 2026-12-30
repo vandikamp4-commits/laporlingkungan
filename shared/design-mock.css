@@ -68,3 +68,63 @@
 @media (max-width: 700px) {
   .gov-app .design-hero-art { max-width: 480px; margin: 0 auto; }
 }
+
+/* Tracking, reports and statistics use the same surfaces as the home page. */
+.gov-app, .staff-shell, .login-page {
+  --navy-900: #1e3f39;
+  --navy-800: #345c55;
+  --navy-700: #345c55;
+  --emerald-700: #1e3f39;
+  --emerald-600: #345c55;
+  --emerald-500: #426e66;
+  --emerald-100: #c3ebe1;
+  --emerald-50: #ecfdf5;
+  --bg: #f6f7f7;
+  --surface: #fff;
+  --line: #dde4e1;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --font-display: var(--font);
+}
+.gov-app .page-head h1, .gov-app .panel h3 { color: #345c55; }
+.gov-app .panel, .staff-shell .panel {
+  border: 1px solid #dde4e1;
+  border-radius: 22px;
+}
+.gov-app .track-head {
+  background: #ecf9f3;
+  border: 1px solid #c3ebe1;
+  border-radius: 20px;
+  padding: clamp(20px, 4vw, 40px);
+  margin-bottom: 20px;
+}
+.gov-app .track-form {
+  max-width: none;
+  border-radius: 999px;
+  padding: 6px 8px 6px 14px;
+}
+.gov-app .track-form .btn, .staff-shell .btn-navy, .login-page .btn-navy {
+  border-radius: 999px;
+  background: #345c55;
+  color: white;
+}
+.gov-app .track-side .panel-soft { background: #ecf9f3; }
+.gov-app .photo-pane { border-radius: 14px; overflow: hidden; }
+.staff-shell .staff-ribbon { background: #ecf9f3; color: #1e3f39; }
+.staff-shell .staff-header { background: white; border-bottom: 1px solid #dde4e1; }
+.staff-shell .staff-header .brand-text strong,
+.staff-shell .staff-header .nav-link { color: #345c55; }
+.staff-shell .staff-header .brand-text small { color: #5d5f5f; }
+.staff-shell .staff-header .nav-link.active { background: #345c55; color: white; }
+.staff-shell .dash-hero, .staff-shell .tech-hero, .login-page .login-brand {
+  background: #345c55;
+  color: white;
+}
+.staff-shell .dash-hero .stat-card, .staff-shell .admin-row,
+.staff-shell .dash-toolbar, .login-page .login-shell {
+  border-radius: 18px;
+  border-color: #dde4e1;
+}
+.staff-shell .dash-hero .stat-card { background: #fff; color: #345c55; }
+.staff-shell .admin-thumb { border-radius: 12px; overflow: hidden; }
+.login-page .login-logo { background: #ecf9f3; }
