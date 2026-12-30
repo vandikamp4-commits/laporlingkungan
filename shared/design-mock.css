@@ -203,3 +203,28 @@
   .design-testimonial-inner { flex-direction: column; text-align: center; }
   .design-testimonial img { width: 160px; }
 }
+
+/* Shared surfaces for the PBO tracking, statistics and staff screens. */
+.gov-app .page-head {
+  background: #e7f7ef;
+  border: 1px solid #c3ebe1;
+  border-radius: 22px;
+  padding: clamp(20px, 3vw, 36px);
+}
+.gov-app .page-head h1, .gov-app .panel h3 { color: #345c55; }
+.gov-app .track-form { border-color: #c3ebe1; background: #fff; }
+.gov-app .track-form:focus-within { outline: 2px solid #345c55; outline-offset: 2px; }
+.gov-app .track-summary, .gov-app .transparency-grid .panel { background: #fff; }
+.gov-app .track-side .panel-soft { background: #e7f7ef; }
+.gov-app .transparency-kpis .stat-card { border-radius: 18px; border-color: #dde4e1; }
+.gov-app .month-chart .bar { background: #345c55; border-radius: 8px 8px 0 0; }
+.staff-shell .dash-body .panel, .staff-shell .account-table-wrap {
+  border: 1px solid #dde4e1;
+  border-radius: 20px;
+}
+.staff-shell .dash-hero .eyebrow { background: #1e3f39; color: #c6f963; }
+.staff-shell .status-tabs button { border-radius: 999px; }
+.staff-shell .admin-row { background: #fff; }
+.staff-shell .tech-list-row { border-radius: 14px; background: #e7f7ef; }
+.login-page .login-brand { background: #345c55; }
+.login-page .login-card { border-radius: 20px; }
